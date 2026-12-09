@@ -12,7 +12,7 @@ New to Git or GitHub? Start with these resources:
 - [Git Glossary](docs/GLOSSARY.md) — Understand the key Git and GitHub terms.
 - [Common Errors](docs/COMMON_ERRORS.md) — Troubleshoot frequent problems.
 
-##  Workshop Goals
+## Workshop Goals
 
 By completing the challenges, you will learn how to:
 
@@ -23,7 +23,7 @@ By completing the challenges, you will learn how to:
 - Push your branch to GitHub.
 - Open a Pull Request for review.
 
-##  Practice Challenges
+## Practice Challenges
 
 Follow the guided exercises in the [`workshop-challenges/`](workshop-challenges/README.md) folder:
 
@@ -32,7 +32,7 @@ Follow the guided exercises in the [`workshop-challenges/`](workshop-challenges/
 3. [Resolving Merge Conflicts](workshop-challenges/03-merge-conflicts.md)
 4. [Your First Pull Request](workshop-challenges/04-first-pull-request.md)
 
-##  Your First Contribution
+## Your First Contribution
 
 1. If you are contributing to the club's original repository and do not have write access, click **Fork** on GitHub.
 2. Clone your fork:
@@ -73,7 +73,7 @@ Follow the guided exercises in the [`workshop-challenges/`](workshop-challenges/
 8. On GitHub, open a Pull Request from your fork's branch to the original repository's `main` branch.
 9. In the PR description, explain what you changed.
 
-##  Contribution Rules
+## Contribution Rules
 
 - Make one small, focused contribution per Pull Request.
 - Use a descriptive branch name.
@@ -82,14 +82,14 @@ Follow the guided exercises in the [`workshop-challenges/`](workshop-challenges/
 - Be respectful in reviews and discussions.
 - Do not edit another contributor's entry without permission.
 
-##  Suggested Branch Names
+## Suggested Branch Names
 
 - `docs/add-your-name`
 - `docs/improve-readme`
 - `fix/fix-typo`
 - `feature/add-resource`
 
-##  Need Help?
+## Need Help?
 
 Open an Issue in this repository and describe:
 
